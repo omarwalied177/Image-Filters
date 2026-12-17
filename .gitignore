@@ -1,0 +1,12 @@
+# Visual Studio build output and local state
+bin/
+obj/
+.vs/
+*.suo
+*.user
+*.userosscache
+CopilotIndices/
+FileContentIndex/
+
+# NuGet
+packages/
