@@ -30,7 +30,7 @@ ImageFilters_Complete/ImageFilters/
   Form1.cs            UI: open image, apply filter, time it, open the graph
   ImageOperations.cs  image loading, display, window extraction and the six filters
   ZedGraph.cs         thin wrapper that draws the timing chart
-  bin/Debug/ZedGraph.dll  chart library the project references
+  lib/ZedGraph.dll    chart library the project references
 ZedGraphSampleCS_v5.0.9/  the ZedGraph vendor sample that shipped with the library
 Documentation.docx        the written report for the course
 ```
@@ -39,8 +39,8 @@ Documentation.docx        the written report for the course
 
 Windows with Visual Studio 2022, .NET Framework 4.8. Open
 `ImageFilters_Complete/ImageFilters/ImageFilters.csproj` and run. The ZedGraph
-reference resolves to the DLL in `bin/Debug`, so the project builds without
-installing anything else.
+reference resolves to `lib/ZedGraph.dll` (the 5.0.9 build that ships with the
+library), so the project builds without installing anything else.
 
 Input is `.bmp` grayscale; the status line shows the loaded image size.
 
@@ -51,6 +51,7 @@ Input is `.bmp` grayscale; the status line shows the loaded image size.
   the form while it works.
 - `ZedGraphSampleCS_v5.0.9/` is the vendor's sample project, kept because the
   report refers to it; it is not part of the app.
-- `bin/` and `obj/` from earlier commits are still in the repository. `.gitignore`
-  now keeps new build output out.
+- Build output is not in the repository; `.gitignore` keeps `bin/`, `obj/` and
+  `.vs/` out. `[TEMPLATE] ImageFilters/` is an untouched copy of the project as
+  it was handed out, kept for reference.
 - No automated tests; results are checked by eye and by the timing chart.
